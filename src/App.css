@@ -1,0 +1,13 @@
+/* COMMON SECTION SPACING */
+.section {
+    min-height: 100vh;
+    padding: 80px 10%;
+    background: #0f172a;
+    color: #ffffff;
+  }
+  @media (max-width: 768px) {
+    .section {
+      padding: 60px 8%;
+    }
+  }
+    

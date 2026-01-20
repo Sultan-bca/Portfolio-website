@@ -1,0 +1,110 @@
+#navbarSupportedContent {
+  padding: 10px 80px;
+}
+
+.navbar-brand {
+  padding-left: 60px;
+}
+
+/* NAVBAR BASE */
+.navbar {
+  padding: 18px 8%;
+  background: rgba(15, 23, 42, 0.95) !important;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* SPACE BETWEEN LINKS AND BUTTON */
+.navbar-collapse {
+  gap: 40px;
+  display: flex;
+  align-items: center;
+}
+
+
+/* BRAND */
+.navbar-brand {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #38bdf8 !important;
+  letter-spacing: 1px;
+}
+
+/* NAV LINKS */
+.navbar-nav .nav-link {
+  color: #e5e7eb !important;
+  font-weight: 500;
+  padding: 6px 14px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* UNDERLINE HOVER EFFECT */
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background: #38bdf8;
+  transition: width 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #38bdf8 !important;
+}
+
+.navbar-nav .nav-link:hover::after {
+  width: 100%;
+}
+
+/* ACTIVE LINK */
+.navbar-nav .nav-link.active {
+  color: #38bdf8 !important;
+}
+
+/* DOWNLOAD CV BUTTON */
+.btn-success {
+  background: #38bdf8;
+  border: none;
+  color: #020617;
+  font-weight: 600;
+  padding: 8px 22px;
+  border-radius: 25px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-success:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(56, 189, 248, 0.4);
+}
+
+/* TOGGLER BUTTON */
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+/* MOBILE MENU */
+@media (max-width: 991px) {
+  .navbar-collapse {
+    margin-top: 15px;
+    background: #020617;
+    padding: 20px;
+    border-radius: 12px;
+  }
+
+  .navbar-nav {
+    gap: 12px;
+  }
+
+  .btn-success {
+    margin-top: 15px;
+    width: 100%;
+    text-align: center;
+  }
+}
